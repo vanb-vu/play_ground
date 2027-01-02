@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "https://vanb-vu.github.io/play_ground/static/css/main.5e5bff1a.css",
+    "main.js": "https://vanb-vu.github.io/play_ground/static/js/main.58e0669f.js",
+    "index.html": "https://vanb-vu.github.io/play_ground/index.html",
+    "main.5e5bff1a.css.map": "https://vanb-vu.github.io/play_ground/static/css/main.5e5bff1a.css.map",
+    "main.58e0669f.js.map": "https://vanb-vu.github.io/play_ground/static/js/main.58e0669f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5e5bff1a.css",
+    "static/js/main.58e0669f.js"
+  ]
+}
