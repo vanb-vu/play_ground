@@ -3,7 +3,7 @@ name: Deploy published Matrix site
 on:
   push:
     branches:
-      - master
+      - deploy/matrix-site
   workflow_dispatch:
 
 permissions:
@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: deploy/matrix-site
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
